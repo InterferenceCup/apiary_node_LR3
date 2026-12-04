@@ -1,12 +1,0 @@
-Command: ninja all
-[1/4] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\straw\OneDrive\Documents\apiary_node_LR2\apiary_node_LR2\build && C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:/esp/v6.1.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Users/straw/OneDrive/Documents/apiary_node_LR2/apiary_node_LR2/build/partition_table/partition-table.bin C:/Users/straw/OneDrive/Documents/apiary_node_LR2/apiary_node_LR2/build/apiary_node.bin"
-FAILED: CMakeFiles/app_check_size C:/Users/straw/OneDrive/Documents/apiary_node_LR2/apiary_node_LR2/build/CMakeFiles/app_check_size 
-C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\straw\OneDrive\Documents\apiary_node_LR2\apiary_node_LR2\build && C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:/esp/v6.1.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Users/straw/OneDrive/Documents/apiary_node_LR2/apiary_node_LR2/build/partition_table/partition-table.bin C:/Users/straw/OneDrive/Documents/apiary_node_LR2/apiary_node_LR2/build/apiary_node.bin"
-Error: All app partitions are too small for binary apiary_node.bin size 0x10b270:
-  - Part 'factory' 0/0 @ 0x10000 size 0x100000 (overflow 0xb270)
-  - Part 'ota_0' 0/16 @ 0x110000 size 0x100000 (overflow 0xb270)
-  - Part 'ota_1' 0/17 @ 0x210000 size 0x100000 (overflow 0xb270)
-[2/4] Performing build step for 'bootloader'
-[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\straw\OneDrive\Documents\apiary_node_LR2\apiary_node_LR2\build\bootloader && C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:/esp/v6.1.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/Users/straw/OneDrive/Documents/apiary_node_LR2/apiary_node_LR2/build/bootloader/bootloader.bin"
-Bootloader binary size 0x50b0 bytes. 0x2f50 bytes (37%) free.
-ninja: build stopped: subcommand failed.
